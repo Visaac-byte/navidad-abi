@@ -19,7 +19,7 @@ window.CONFIG = {
   portada: {
     titulo: "Un regalo muy especial",
     // Tu frase personal. Aparece debajo del sobre, antes del botón.
-    frase: "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor.",
+    frase: "“Freud decía que las coincidencias no existen; que cuando nos topamos con alguien en realidad es porque ya lo habíamos visto antes con el rabillo del ojo y lo dejamos pasar. Pero se quedó ahí, en nuestro subconsciente, y no paramos hasta conseguirlo.”",
     boton: "Abrir mi regalo de Navidad 🎁",
   },
 
@@ -50,9 +50,9 @@ window.CONFIG = {
   carta: {
     saludo: "Abigail:",
     parrafos: [
-      "Has sido el imprevisto más lindo que me pasó este año. No estabas en mis planes, y ahora no me imagino un plan donde no estés.",
-      "Llevamos años conociéndonos, y míranos: por fin las cosas se dieron. No antes, cuando quizá no habríamos sabido cuidarlo, sino justo en el momento correcto y con la persona correcta.",
-      "Me gusta lo que soy cuando estoy contigo. Me gusta que lo más sencillo, contigo, se vuelva un buen recuerdo. Y me gusta pensar en todo lo que todavía nos falta por vivir.",
+      "Has sido el imprevisto más lindo que me pasó este año. No estabas en mis planes y ahora no me imagino un plan donde no estés.",
+      "Llevamos años conociéndonos y míranos: por fin las cosas se dieron. No antes, cuando quizá no habríamos sabido cuidarlo, sino justo en el momento correcto y con la persona correcta.",
+      "Me gustan nuestras pláticas por horas en el coche, me gusta tu sonrisa, me gusta tu resiliencia. Y me gusta pensar en todo lo que todavía nos falta por vivir.",
       "Esta Navidad no necesito pedir nada. Lo que quería ya me contesta los mensajes.",
       "Gracias por llegar, y sobre todo por quedarte.",
     ],
@@ -71,9 +71,9 @@ window.CONFIG = {
   /* ---------- Trivia ----------
      La respuesta correcta SIEMPRE es la "b". Escribe tus preguntas aquí. */
   trivia: [
-    { pregunta: "Pregunta 1", a: "Opción A", b: "Opción B (correcta)", c: "Opción C" },
-    { pregunta: "Pregunta 2", a: "Opción A", b: "Opción B (correcta)", c: "Opción C" },
-    { pregunta: "Pregunta 3", a: "Opción A", b: "Opción B (correcta)", c: "Opción C" },
+    { pregunta: "¿Dónde nos vimos por primera vez?", a: "Reynosa", b: "Río Bravo", c: "París" },
+    { pregunta: "¿Dónde fue nuestro primer beso?", a: "En la playa", b: "En el carro", c: "En la feria" },
+    { pregunta: "¿En qué año te mandé mensaje por primera vez?", a: "2017", b: "2018", c: "2019" },
   ],
 
   /* ---------- Boleto final ---------- */
