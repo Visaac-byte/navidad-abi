@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="es" class="bloqueado">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#0B3D2E">
+  <title>Tu regalo de Navidad 🎄</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Great+Vibes&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css?v=3">
+</head>
+<body class="pagina-sorpresa" data-pagina="sorpresa">
+  <canvas class="nieve" aria-hidden="true"></canvas>
+
+  <main class="sorpresa">
+
+    <!-- ============ Sección 2: El pino y nosotros ============ -->
+    <section class="sec-pino" id="sec-pino" aria-label="El pino y nosotros">
+      <div class="escena-pino" id="escena-pino">
+        <svg class="pino" id="pino" viewBox="0 0 300 400" role="img" aria-label="Un pino de Navidad que se ilumina">
+          <defs>
+            <linearGradient id="verde1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#2A8A5C"/>
+              <stop offset="1" stop-color="#0E4A31"/>
+            </linearGradient>
+            <linearGradient id="verde2" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#31976A"/>
+              <stop offset="1" stop-color="#125238"/>
+            </linearGradient>
+            <linearGradient id="oroEstrella" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#FFF1B8"/>
+              <stop offset=".5" stop-color="#E9C75A"/>
+              <stop offset="1" stop-color="#B8901F"/>
+            </linearGradient>
+            <radialGradient id="halo">
+              <stop offset="0" stop-color="#FFE9A0" stop-opacity=".9"/>
+              <stop offset=".4" stop-color="#D4AF37" stop-opacity=".35"/>
+              <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+            </radialGradient>
+            <radialGradient id="resplandor">
+              <stop offset="0" stop-color="#D4AF37" stop-opacity=".22"/>
+              <stop offset="1" stop-color="#D4AF37" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+
+          <ellipse class="a resplandor" cx="150" cy="220" rx="150" ry="190" fill="url(#resplandor)"/>
+          <ellipse class="a suelo" cx="150" cy="372" rx="120" ry="12" fill="#F8F1E3" opacity=".9"/>
+          <rect class="a tronco" x="137" y="328" width="26" height="44" rx="3" fill="#6B4226"/>
+
+          <path class="a nivel n1" d="M150 200 L282 336 Q150 358 18 336 Z" fill="url(#verde1)"/>
+          <path class="a nivel n2" d="M150 140 L257 266 Q150 284 43 266 Z" fill="url(#verde2)"/>
+          <path class="a nivel n3" d="M150 86 L232 196 Q150 212 68 196 Z" fill="url(#verde1)"/>
+          <path class="a nivel n4" d="M150 40 L202 126 Q150 138 98 126 Z" fill="url(#verde2)"/>
+
+          <g class="guirnaldas" fill="none" stroke="#D4AF37" stroke-width="1.6" stroke-linecap="round">
+            <path class="a cinta c1" d="M56 300 Q150 332 244 290"/>
+            <path class="a cinta c2" d="M78 230 Q150 262 222 222"/>
+            <path class="a cinta c3" d="M98 166 Q150 190 204 158"/>
+            <path class="a cinta c4" d="M120 102 Q150 116 180 96"/>
+          </g>
+
+          <g class="esferas" id="esferas"></g>
+          <g class="luces" id="luces"></g>
+
+          <g class="a estrella-grupo" id="estrella">
+            <circle class="estrella-halo" cx="150" cy="38" r="40" fill="url(#halo)"/>
+            <path class="estrella" d="M150 14 L156.5 30.5 L174 31.5 L160.5 42.5 L165 60 L150 50 L135 60 L139.5 42.5 L126 31.5 L143.5 30.5 Z" fill="url(#oroEstrella)" stroke="#FFF6D0" stroke-width="1"/>
+            <circle cx="150" cy="38" r="34" fill="transparent"/>
+          </g>
+        </svg>
+        <p class="pista-saltar" id="pista-saltar">Toca para saltar</p>
+      </div>
+
+      <div class="foto-principal" id="foto-principal">
+        <img id="img-principal" alt="Abigail e Isaac" decoding="async">
+        <div class="foto-vacia" aria-hidden="true"><span>📷</span><span>Aquí va nuestra foto</span></div>
+        <div class="foto-viñeta" aria-hidden="true"></div>
+        <div class="foto-grano" aria-hidden="true"></div>
+        <h2 class="foto-texto titulo-script" id="foto-texto"></h2>
+        <button class="desliza" id="desliza" type="button">
+          <span>Desliza hacia abajo</span>
+          <span class="desliza-flecha" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <div class="guirnalda" aria-hidden="true"></div>
+
+    <!-- ============ Sección 3: Nuestra canción ============ -->
+    <section class="seccion sec-cancion" aria-labelledby="t-cancion">
+      <h2 class="titulo-script revelar" id="t-cancion">Nuestra canción</h2>
+      <div class="vinilo-escena revelar">
+        <div class="vinilo" aria-hidden="true">
+          <div class="vinilo-etiqueta"><span>❤</span></div>
+        </div>
+        <div class="brazo" aria-hidden="true"></div>
+      </div>
+      <p class="cancion-nombre revelar" id="cancion-nombre"></p>
+      <p class="cancion-artista revelar" id="cancion-artista"></p>
+      <a class="btn btn-spotify revelar" id="btn-spotify" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 1.5a10.5 10.5 0 1 0 0 21 10.5 10.5 0 0 0 0-21zm4.8 15.1a.65.65 0 0 1-.9.2c-2.5-1.5-5.6-1.8-9.3-1a.65.65 0 1 1-.3-1.3c4-.9 7.5-.5 10.3 1.2.3.2.4.6.2.9zm1.3-2.9a.8.8 0 0 1-1.1.3c-2.8-1.7-7.2-2.2-10.5-1.2a.8.8 0 0 1-.5-1.6c3.8-1.1 8.6-.6 11.8 1.4.4.2.5.7.3 1.1zm.1-3c-3.4-2-9-2.2-12.2-1.2a1 1 0 1 1-.6-1.9c3.7-1.1 9.9-.9 13.8 1.4a1 1 0 0 1-1 1.7z"/></svg>
+        Escuchar en Spotify
+      </a>
+      <div class="spotify-marco revelar">
+        <iframe id="spotify-embed" title="Reproductor de Spotify" width="100%" height="152" frameborder="0" loading="lazy" allow="clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+      </div>
+    </section>
+
+    <div class="guirnalda" aria-hidden="true"></div>
+
+    <!-- ============ Sección 4: Cuatro regalos ============ -->
+    <section class="seccion sec-regalos" aria-labelledby="t-regalos">
+      <h2 class="titulo-script revelar" id="t-regalos">Toca cada regalo</h2>
+      <div class="regalos revelar" id="regalos"></div>
+    </section>
+
+    <div class="guirnalda" aria-hidden="true"></div>
+
+    <!-- ============ Sección 5: La carta ============ -->
+    <section class="seccion sec-carta" aria-label="La carta">
+      <article class="carta" id="carta"></article>
+    </section>
+
+    <div class="guirnalda" aria-hidden="true"></div>
+
+    <!-- ============ Sección 6: Nuestra historia en mapas ============ -->
+    <section class="seccion sec-mapas" aria-labelledby="t-mapas">
+      <h2 class="titulo-script revelar" id="t-mapas">Nuestra historia en mapas</h2>
+      <ol class="linea-tiempo" id="lugares"></ol>
+    </section>
+
+    <div class="guirnalda" aria-hidden="true"></div>
+
+    <!-- ============ Sección 7: Todavía queda un regalo ============ -->
+    <section class="seccion sec-final" aria-label="Todavía queda un regalo">
+      <div class="final-intro" id="final-intro">
+        <svg class="mini-pino revelar" viewBox="0 0 120 140" aria-hidden="true">
+          <path d="M60 30 L100 100 Q60 110 20 100 Z" fill="#1E7A50"/>
+          <path d="M60 22 L88 70 Q60 78 32 70 Z" fill="#26905F"/>
+          <rect x="54" y="102" width="12" height="16" rx="2" fill="#6B4226"/>
+          <circle cx="45" cy="88" r="4" fill="#8B1E2D"/><circle cx="74" cy="80" r="4" fill="#D4AF37"/>
+          <circle cx="58" cy="58" r="3.5" fill="#F8F1E3"/><circle cx="70" cy="96" r="3.5" fill="#F8F1E3"/>
+          <g class="mini-estrella" id="mini-estrella">
+            <circle cx="60" cy="18" r="18" fill="transparent"/>
+            <path d="M60 6 L63.5 14.5 L72.5 15 L65.5 20.7 L67.8 29.5 L60 24.6 L52.2 29.5 L54.5 20.7 L47.5 15 L56.5 14.5 Z" fill="#E9C75A"/>
+          </g>
+        </svg>
+        <h2 class="titulo-script revelar">Todavía queda un regalo…</h2>
+        <button class="btn btn-oro revelar" id="btn-descubrir" type="button">Descubrirlo ✨</button>
+      </div>
+
+      <div class="trivia" id="trivia" hidden>
+        <p class="trivia-indicador" id="trivia-indicador">1 de 3</p>
+        <p class="trivia-pregunta" id="trivia-pregunta"></p>
+        <div class="trivia-opciones" id="trivia-opciones"></div>
+        <p class="trivia-resultado" id="trivia-resultado" aria-live="polite"></p>
+      </div>
+
+      <div class="premio" id="premio" hidden>
+        <div class="boleto" id="boleto">
+          <div class="boleto-cuerpo">
+            <div class="boleto-cabecera">
+              <span>Pase de abordar</span>
+              <span>✈︎ 🎄</span>
+            </div>
+            <p class="boleto-valido">BOLETO VÁLIDO</p>
+            <p class="boleto-para">para un viaje al</p>
+            <p class="boleto-destino" id="boleto-destino"></p>
+            <p class="boleto-lugar" id="boleto-lugar"></p>
+            <div class="boleto-datos">
+              <div><span>Pasajera</span><strong id="boleto-pasajera"></strong></div>
+              <div><span>Acompañante</span><strong id="boleto-acompanante"></strong></div>
+              <div class="ancho"><span>Fecha</span><strong id="boleto-fecha"></strong></div>
+            </div>
+          </div>
+          <div class="boleto-talon">
+            <div class="boleto-codigo" aria-hidden="true"></div>
+            <span class="boleto-admite"><span>ADMITE 2</span><span>Navidad ❤</span></span>
+          </div>
+        </div>
+        <p class="premio-nota">Tómale captura, es oficial 📸</p>
+        <a class="btn btn-oro" href="./index.html">Volver al inicio</a>
+      </div>
+    </section>
+
+    <footer class="pie">Hecho con ❤️ para ti</footer>
+  </main>
+
+  <!-- Visor de fotos de los regalos -->
+  <div class="visor" id="visor" role="dialog" aria-modal="true" aria-label="Foto del regalo" hidden>
+    <img class="visor-img" id="visor-img" alt="">
+    <div class="visor-vacio" id="visor-vacio" hidden><span>🎁</span><span>Aquí irá una foto muy especial</span></div>
+    <button class="visor-cerrar" id="visor-cerrar" type="button" aria-label="Cerrar foto">✕</button>
+  </div>
+
+  <div class="secreto" id="secreto" role="status" aria-live="polite"></div>
+  <canvas class="confeti" id="confeti" aria-hidden="true"></canvas>
+
+  <script src="./js/config.js?v=3"></script>
+  <script src="./js/main.js?v=3"></script>
+</body>
+</html>
