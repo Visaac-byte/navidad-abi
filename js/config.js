@@ -12,7 +12,7 @@ window.CONFIG = {
   /* ---------- Nombres ---------- */
   nombres: {
     ella: "Abigail",
-    el: "Isaac",
+    el: "Jose Isaac",
   },
 
   /* ---------- Portada (index.html) ---------- */
@@ -57,7 +57,7 @@ window.CONFIG = {
       "Gracias por llegar, y sobre todo por quedarte.",
     ],
     despedida: "Con todo mi corazón,",
-    firma: "Isaac ❤️",
+    firma: "Jose Isaac ❤️",
   },
 
   /* ---------- Lugares del mapa ----------
